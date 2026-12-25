@@ -13,13 +13,23 @@
 Структура репозитория :
 
 sql/01_normalization_demo.sql Нормализация на живых данных, проверка соединения без потерь
+
 sql/02_schema.sql Таблицы, ключи, ограничения
+
 sql/03_logic.sql Триггеры, процедуры, отчёт, представления
+
 sql/04_seed.sql Тестовые данные  
+
 sql/05_security.sql Роли и права  
+
 sql/06_migration_search.sql Миграция, откат в 06_rollback.sql  
+
 docs/erd.puml, docs/erd.png ER-диаграмма
-docs/schema_before.sql, docs/schema_after.sql, docs/migration.diff Дампы до и после миграции и разница между ними  
+
+docs/schema_before.sql, docs/schema_after.sql, docs/migration.diff Дампы до и после миграции и разница между ними 
+
 tests/ Автопроверки, проверка прав, замер скорости поиска
+
 README.md - описание проекта  и  его структуры
+
 run_all.sql удаление и создание заново базы library и library_norm , (если у вас уже есть базы с такими именами, сначала сохраните их).
